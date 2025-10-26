@@ -3,6 +3,7 @@ from pydantic import BaseModel
 from fastapi.middleware.cors import CORSMiddleware
 import joblib
 
+
 app = FastAPI(
     title="Naive Bayes Sentiment API",
     description="API untuk prediksi sentimen menggunakan model Naive Bayes + TF-IDF",
